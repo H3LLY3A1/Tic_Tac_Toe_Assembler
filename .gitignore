@@ -1,0 +1,9 @@
+# Outputs and temporary files
+*.log
+*.out
+*.tmp
+*.temp
+
+# Editor settings
+.vscode/
+.idea/
